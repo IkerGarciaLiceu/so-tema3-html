@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tema 3</title>
+    <link rel="stylesheet" href="css/estils.css">
+</head>
+<body>
+    <main>
+        <h1>Els nombres de l'ordinador</h1>
+
+        <h2>El bit i el sistema binari</h2>
+        <p>Els dispositius electrònics representen la informació amb <strong>bits</strong>, que només poden tenir el valor 0 o 1.</p>
+        <p>El sistema binari és de base 2: cada posició val el doble que la posició de la dreta. Per exemple, 1011 en binari és 11 en decimal.</p>
+
+        <h2>Hexadecimal i octal</h2>
+        <p>El sistema hexadecimal és de base 16 i utilitza els símbols del 0 al 9 i de la A a la F.</p>
+        <p>Un dígit hexadecimal representa quatre bits. El sistema octal és de base 8 i agrupa els bits de tres en tres.</p>
+
+        <h2>Bytes i unitats</h2>
+        <p>Un <strong>byte</strong> són 8 bits i pot representar 256 valors, del 0 al 255. És una unitat habitual per mesurar fitxers i memòria.</p>
+        <p>Les unitats decimals i les binàries no són iguals: 1 kB són 1.000 bytes, mentre que 1 KiB són 1.024 bytes.</p>
+        <table>
+            <tr>
+                <th>Posició del bit</th>
+                <td>7</td><td>6</td><td>5</td><td>4</td><td>3</td><td>2</td><td>1</td><td>0</td>
+            </tr>
+            <tr>
+                <th>Valor decimal</th>
+                <td>128</td><td>64</td><td>32</td><td>16</td><td>8</td><td>4</td><td>2</td><td>1</td>
+            </tr>
+        </table>
+
+        <h2>Caràcters i codificació</h2>
+        <p>Els fitxers de text guarden bytes. La codificació indica quina taula s'ha d'utilitzar per convertir aquests bytes en lletres.</p>
+        <ul>
+            <li><strong>ASCII:</strong> 7 bits i 128 caràcters bàsics.</li>
+            <li><strong>ISO-8859-1 (Latin-1):</strong> 8 bits; inclou molts caràcters de l'Europa occidental.</li>
+            <li><strong>Unicode:</strong> assigna un codi a caràcters de moltes llengües.</li>
+            <li><strong>UTF-8:</strong> utilitza d'1 a 4 bytes i és compatible amb ASCII.</li>
+        </ul>
+        <p>En UTF-8, les lletres ASCII ocupen 1 byte; moltes lletres accentuades, la ç i el punt volat de l·l ocupen 2 bytes.</p>
+        <p>En català escrivim, per exemple, informació, codificació, veïna i col·lecció: els accents, la ç i el punt volat formen part del text.</p>
+
+        <h2>Bits i bytes en xarxa</h2>
+        <p>La b minúscula vol dir bit i la B majúscula vol dir byte. Les velocitats de xarxa sovint s'anuncien en Mbps, és a dir, megabits per segon.</p>
+        <p>Per passar de megabits a megabytes per segon, dividim la velocitat per 8.</p>
+        <div class="recorda"><strong>Recorda:</strong> comprova que el fitxer i la codificació anunciada coincideixin; per a pàgines web, fes servir UTF-8.</div>
+
+        <h2>Entitats HTML</h2>
+        <p>Entitats: la codificació de la pa&ccedil;a &eacute; col&middot;lectiva.</p>
+        <p>Un pendrive costa 12 €. UTF-8 també pot representar l'euro i molts altres símbols.</p>
+    </main>
+</body>
+</html>
